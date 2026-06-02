@@ -1,6 +1,6 @@
 function display(nd)
 mode = 2;
-if (mode==1)
+if (mode==1)%
   printf("Displaying node\n");
   printf("Type = ");disp(nd.type)
   printf("Data = ");disp(nd.data)
